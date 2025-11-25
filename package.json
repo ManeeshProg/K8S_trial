@@ -1,0 +1,27 @@
+{
+  "name": "k8s_trial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"node --watch index.js",
+    "start":"node index.js",
+    "deplow":"sh deploy.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ManeeshProg/K8S_trial.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ManeeshProg/K8S_trial/issues"
+  },
+  "homepage": "https://github.com/ManeeshProg/K8S_trial#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
